@@ -16,10 +16,10 @@ PillboxView shows a small bubble, pill looking rounded box that slides in from t
 
 ### Essentials
 
-- class `PillView`
+- class [PillView](https://github.com/Awesomeplayer165/PillboxView/wiki/PillView)
   - A UIView to display two forms of dynamic content based on the conditions or needs of a developer.
 - enum `PillShowType`
-  - Indicates the type of information that the `PillView` is showing.
+  - Indicates the type of information that the [PillView](https://github.com/Awesomeplayer165/PillboxView/wiki/PillView) is showing.
 
 ### Asynchronous Tasking
 
