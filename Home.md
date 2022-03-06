@@ -30,11 +30,11 @@ PillboxView shows a small bubble, pill looking rounded box that slides in from t
 
 ### Instant Erring
 
-- func showError(message: String, vcView: UIView)
+- func `showError(message: String, vcView: UIView)`
   - Starts the acknowledgement of the error of an instant task to the main UI.
 
 ### Visual Transitions
-- func reveal(animated: Bool, completionHandler: (() -> Void)?)
+- func `reveal(animated: Bool, completionHandler: (() -> Void)?)`
   - Hides the `pillView` to the top of the screen.
-- func dismiss(animated: Bool, completionHandler: (() -> Void)?)
+- func `dismiss(animated: Bool, completionHandler: (() -> Void)?)`
   - Hides the `pillView` to the top of the screen.
