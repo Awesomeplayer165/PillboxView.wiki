@@ -1,4 +1,4 @@
-- PillView
+## PillView
   - init()
   - init(activityIndicator: UIActivityIndicatorView)
   - init(isNavigationControllerPresent: Bool)
