@@ -2,7 +2,7 @@
 
 **Note**: A full version and more complete has been moved to the [DocC Docs](https://docs.awesomeplayer.tech/documentation/pillboxview)
 
-A small pill that presents a view on an asynchronous on-going task, the state of an asynchronous task, or instant task
+**A small pill that presents a view on an asynchronous on-going task, the state of an asynchronous task, or instant task**
 
 ## Overview
 
